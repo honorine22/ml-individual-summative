@@ -38,7 +38,6 @@ mlruns/
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -57,9 +56,9 @@ logs/
 .cache/
 
 # Environment
-.env
-.env.local
 
 # Reports (keep structure for rubric)
 reports/locust/*.csv
 
+config.bat
+node_modules

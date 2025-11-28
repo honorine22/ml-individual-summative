@@ -219,6 +219,8 @@ def create_demo_model():
     
     # Create dummy scaler data (128 features)
     import numpy as np
+import utils.transport
+import utils.session
     dummy_mean = np.zeros(128)
     dummy_scale = np.ones(128)
     
